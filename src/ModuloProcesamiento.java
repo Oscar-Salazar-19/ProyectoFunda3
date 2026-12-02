@@ -8,7 +8,7 @@ public class ModuloProcesamiento {
             return saldo;
         }
         OperacionesBancarias actual = colaPendientes.poll();
-        if (actual.getTipo().equals("Depósito")) {
+        if (actual.getTipo().equals("Deposito")) {
             saldo += actual.getMonto();
             actual.setEstado("Procesada");
             pilaProcesadas.push(actual);
@@ -28,7 +28,7 @@ public class ModuloProcesamiento {
             return saldo;
         }
         OperacionesBancarias ultima = pilaProcesadas.pop();
-        if (ultima.getTipo().equals("Depósito")) {
+        if (ultima.getTipo().equals("Deposito")) {
             saldo -= ultima.getMonto();
         } else {
             saldo += ultima.getMonto();
@@ -40,7 +40,7 @@ public class ModuloProcesamiento {
     public void mostrarHistorial(List<OperacionesBancarias> historial) {
         System.out.println("\nHistorial");
         if (historial.isEmpty()) {
-            System.out.println("Historial vacío.");
+            System.out.println("Historial vacio.");
             return;
         }
         for (OperacionesBancarias op : historial) {
