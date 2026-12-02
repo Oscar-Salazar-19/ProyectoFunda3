@@ -12,7 +12,7 @@ public class PruebaProcesamiento {
         List<OperacionesBancarias> historial = new ArrayList<>();
         ModuloProcesamiento proc = new ModuloProcesamiento();
 
-        String[] tipos = {"Deposito", "Retiro", "Retiro", "Depósito"};
+        String[] tipos = {"Deposito", "Retiro", "Retiro", "Deposito"};
         double[] montos = {300, 200, 1500, 100};
         for (int i = 0; i < 4; i++) {
             OperacionesBancarias op = new OperacionesBancarias(i + 1, tipos[i], montos[i]);
